@@ -1,6 +1,6 @@
 # Project status (auto-updated)
 
-**Last update:** 06-12-2026, 04:49 CET (Europe/Madrid).
+**Last update:** 06-12-2026, 14:00 CET (Europe/Madrid).
 **Source:** GitHub API. **Time zone:** Europe/Madrid.
 
 > Read-only data. It may be delayed or affected by API errors; it is not an official source.
@@ -9,13 +9,13 @@
 
 | Search | Results |
 |---|---:|
-| `gta 6` | 21,319 |
-| `gta6` | 18,190 |
-| `leonida` | 3,058 |
-| `"grand theft auto vi"` | 401 |
-| `topic:gta6` | 1,292 |
+| `gta 6` | 21,345 |
+| `gta6` | 18,210 |
+| `leonida` | 3,064 |
+| `"grand theft auto vi"` | 402 |
+| `topic:gta6` | 1,296 |
 | `topic:xbox-series-x` | 97 |
-| `topic:reverse-engineer-anything` | 23 |
+| `topic:reverse-engineer-anything` | 24 |
 
 ## Repositories
 
@@ -28,7 +28,7 @@
 | [`LooperSalty/AnyXboxX`](https://github.com/LooperSalty/AnyXboxX) | 599 | 111 | 109 | 2026-12-01 |
 | [`OnlyMoisties/GTA6-BootTest`](https://github.com/OnlyMoisties/GTA6-BootTest) | 47 | 4 | 2 | 2026-11-24 |
 | [`californiaAlmonds/OpenScarlett`](https://github.com/californiaAlmonds/OpenScarlett) | 109 | 16 | 21 | 2026-12-02 |
-| [`Ahmet-Dedeler/awesome-gta6-reverse-engineering`](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | 1.1k | 74 | 1 | 2026-12-05 |
+| [`Ahmet-Dedeler/awesome-gta6-reverse-engineering`](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | 1.1k | 75 | 1 | 2026-12-06 |
 | [`4lwayz/portwatch-vi`](https://github.com/4lwayz/portwatch-vi) | 8.6k | 261 | 385 | 2026-12-06 |
 
 ## Errors from the last run
