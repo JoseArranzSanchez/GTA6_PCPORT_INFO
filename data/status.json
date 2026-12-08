@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-08T04:06:05+00:00",
-  "generated_at_local": "2026-12-08T05:06:05+01:00",
+  "generated_at_utc": "2026-12-08T16:23:55+00:00",
+  "generated_at_local": "2026-12-08T17:23:55+01:00",
   "timezone": "Europe/Madrid",
   "timezone_label": "CET",
   "source": "GitHub API",
   "counts": {
-    "gta 6": 21438,
-    "gta6": 18279,
-    "leonida": 3088,
-    "\"grand theft auto vi\"": 404,
-    "topic:gta6": 1320,
+    "gta 6": 21523,
+    "gta6": 18290,
+    "leonida": 3081,
+    "\"grand theft auto vi\"": 407,
+    "topic:gta6": 1323,
     "topic:xbox-series-x": 97,
     "topic:reverse-engineer-anything": 24
   },
@@ -80,8 +80,8 @@
     "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
       "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "html_url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "stars": 1094,
-      "forks": 77,
+      "stars": 1103,
+      "forks": 78,
       "open_issues": 1,
       "pushed_at": "2026-12-07T13:08:31Z",
       "archived": false
@@ -89,10 +89,10 @@
     "4lwayz/portwatch-vi": {
       "full_name": "4lwayz/portwatch-vi",
       "html_url": "https://github.com/4lwayz/portwatch-vi",
-      "stars": 8848,
-      "forks": 266,
-      "open_issues": 396,
-      "pushed_at": "2026-12-08T03:24:25Z",
+      "stars": 8911,
+      "forks": 269,
+      "open_issues": 401,
+      "pushed_at": "2026-12-08T16:23:43Z",
       "archived": false
     }
   },
