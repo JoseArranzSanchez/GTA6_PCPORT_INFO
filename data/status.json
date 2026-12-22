@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-21T21:32:33+00:00",
-  "generated_at_local": "2026-12-21T22:32:33+01:00",
+  "generated_at_utc": "2026-12-22T03:08:37+00:00",
+  "generated_at_local": "2026-12-22T04:08:37+01:00",
   "timezone": "Europe/Madrid",
   "timezone_label": "CET",
   "source": "GitHub API",
   "counts": {
-    "gta 6": 22054,
-    "gta6": 18819,
-    "leonida": 3295,
-    "\"grand theft auto vi\"": 478,
-    "topic:gta6": 1564,
+    "gta 6": 22067,
+    "gta6": 18815,
+    "leonida": 3301,
+    "\"grand theft auto vi\"": 480,
+    "topic:gta6": 1568,
     "topic:xbox-series-x": 121,
     "topic:reverse-engineer-anything": 25
   },
@@ -33,13 +33,14 @@
       "archived": false
     },
     "ubiquitarianism/leonida": {
-      "full_name": "ProjectLeonida/mandy",
-      "html_url": "https://github.com/ProjectLeonida/mandy",
-      "stars": 5277,
-      "forks": 1160,
-      "open_issues": 351,
-      "pushed_at": "2026-12-03T09:12:50Z",
-      "archived": false
+      "full_name": "ubiquitarianism/leonida",
+      "html_url": "https://github.com/ubiquitarianism/leonida",
+      "stars": null,
+      "forks": null,
+      "open_issues": null,
+      "pushed_at": null,
+      "archived": true,
+      "status": 404
     },
     "R0Y00/Xbox2Windows": {
       "full_name": "R0Y00/Xbox2Windows",
@@ -80,7 +81,7 @@
     "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
       "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "html_url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "stars": 1289,
+      "stars": 1293,
       "forks": 95,
       "open_issues": 2,
       "pushed_at": "2026-12-19T17:47:39Z",
@@ -89,7 +90,7 @@
     "4lwayz/portwatch-vi": {
       "full_name": "4lwayz/portwatch-vi",
       "html_url": "https://github.com/4lwayz/portwatch-vi",
-      "stars": 9250,
+      "stars": 9251,
       "forks": 308,
       "open_issues": 406,
       "pushed_at": "2026-12-11T19:53:09Z",
@@ -99,7 +100,7 @@
   "errors": [
     "`xcl-dev/xcl`: HTTP 451",
     "`Marvisak/VIctory`: HTTP 451",
-    "`ubiquitarianism/leonida`: HTTP 451",
+    "`ubiquitarianism/leonida`: 404 (not available)",
     "`R0Y00/Xbox2Windows`: HTTP 451",
     "`LooperSalty/AnyXboxX`: HTTP 451",
     "`californiaAlmonds/OpenScarlett`: HTTP 451"
