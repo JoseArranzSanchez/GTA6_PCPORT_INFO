@@ -1,6 +1,6 @@
 # Project status (auto-updated)
 
-**Last update:** 28-12-2026, 06:28 CET (Europe/Madrid).
+**Last update:** 28-12-2026, 16:55 CET (Europe/Madrid).
 **Source:** GitHub API. **Time zone:** Europe/Madrid.
 
 > Read-only data. It may be delayed or affected by API errors; it is not an official source.
@@ -9,11 +9,11 @@
 
 | Search | Results |
 |---|---:|
-| `gta 6` | 22,420 |
-| `gta6` | 19,010 |
-| `leonida` | 3,395 |
-| `"grand theft auto vi"` | 468 |
-| `topic:gta6` | 1,682 |
+| `gta 6` | 22,438 |
+| `gta6` | 19,024 |
+| `leonida` | 3,404 |
+| `"grand theft auto vi"` | 469 |
+| `topic:gta6` | 1,697 |
 | `topic:xbox-series-x` | 129 |
 | `topic:reverse-engineer-anything` | 26 |
 
@@ -26,7 +26,7 @@
 | [`ubiquitarianism/leonida`](https://github.com/ubiquitarianism/leonida) | n/d | n/d | n/d | n/d |
 | [`R0Y00/Xbox2Windows`](https://github.com/R0Y00/Xbox2Windows) | 2.1k | 241 | 241 | 2026-12-03 |
 | [`LooperSalty/AnyXboxX`](https://github.com/LooperSalty/AnyXboxX) | 599 | 111 | 109 | 2026-12-01 |
-| [`OnlyMoisties/GTA6-BootTest`](https://github.com/OnlyMoisties/GTA6-BootTest) | 47 | 4 | 2 | 2026-11-24 |
+| [`OnlyMoisties/GTA6-BootTest`](https://github.com/OnlyMoisties/GTA6-BootTest) | 46 | 4 | 2 | 2026-11-24 |
 | [`californiaAlmonds/OpenScarlett`](https://github.com/californiaAlmonds/OpenScarlett) | 109 | 16 | 21 | 2026-12-02 |
 | [`Ahmet-Dedeler/awesome-gta6-reverse-engineering`](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) | 1.4k | 109 | 0 | 2026-12-26 |
 | [`4lwayz/portwatch-vi`](https://github.com/4lwayz/portwatch-vi) | 9.2k | 307 | 405 | 2026-12-11 |
