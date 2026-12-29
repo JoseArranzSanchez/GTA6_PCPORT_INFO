@@ -42,11 +42,11 @@
 <!-- AUTO:STATUS:START -->
 ### Status right now (auto-updated)
 
-**Last update:** 29-12-2026, 08:57 CET (Europe/Madrid).
+**Last update:** 29-12-2026, 17:25 CET (Europe/Madrid).
 
 - **GTA VI:** released on 19-11-2026 on PS5 and Xbox Series X|S; no PC version announced.
 - **Unofficial port:** no public project is playable; the best state is menus and a black world load.
-- **GitHub:** `gta 6` 22,524 · `gta6` 19,087 · `leonida` 3,420 · `topic:gta6` 1,741.
+- **GitHub:** `gta 6` 22,565 · `gta6` 19,121 · `leonida` 3,432 · `topic:gta6` 1,760.
 - **XCL:** 9.1k stars · 1,832 issues+PRs · last push 2026-12-03.
 - **VIctory:** 14.6k stars · 2,508 issues+PRs · last push 2026-11-25.
 - **Leonida:** n/d stars · n/d issues+PRs · last push n/d.
