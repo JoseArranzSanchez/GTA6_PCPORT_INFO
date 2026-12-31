@@ -1,6 +1,6 @@
 # Project status (auto-updated)
 
-**Last update:** 30-12-2026, 20:13 CET (Europe/Madrid).
+**Last update:** 31-12-2026, 01:55 CET (Europe/Madrid).
 **Source:** GitHub API. **Time zone:** Europe/Madrid.
 
 > Read-only data. It may be delayed or affected by API errors; it is not an official source.
@@ -9,13 +9,13 @@
 
 | Search | Results |
 |---|---:|
-| `gta 6` | 22,825 |
-| `gta6` | 19,347 |
-| `leonida` | 3,451 |
+| `gta 6` | 22,810 |
+| `gta6` | 19,339 |
+| `leonida` | 3,455 |
 | `"grand theft auto vi"` | 475 |
-| `topic:gta6` | 1,787 |
+| `topic:gta6` | 1,800 |
 | `topic:xbox-series-x` | 131 |
-| `topic:reverse-engineer-anything` | 26 |
+| `topic:reverse-engineer-anything` | 27 |
 
 ## Repositories
 
