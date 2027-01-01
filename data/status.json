@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2027-01-01T03:36:47+00:00",
-  "generated_at_local": "2027-01-01T04:36:47+01:00",
+  "generated_at_utc": "2027-01-01T12:20:55+00:00",
+  "generated_at_local": "2027-01-01T13:20:55+01:00",
   "timezone": "Europe/Madrid",
   "timezone_label": "CET",
   "source": "GitHub API",
   "counts": {
-    "gta 6": 22697,
-    "gta6": 19259,
-    "leonida": 3471,
-    "\"grand theft auto vi\"": 477,
-    "topic:gta6": 1824,
-    "topic:xbox-series-x": 135,
+    "gta 6": 22712,
+    "gta6": 19273,
+    "leonida": 3480,
+    "\"grand theft auto vi\"": 479,
+    "topic:gta6": 1827,
+    "topic:xbox-series-x": 137,
     "topic:reverse-engineer-anything": 28
   },
   "repos": {
@@ -81,7 +81,7 @@
     "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
       "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "html_url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "stars": 1437,
+      "stars": 1439,
       "forks": 113,
       "open_issues": 1,
       "pushed_at": "2026-12-31T16:03:15Z",
